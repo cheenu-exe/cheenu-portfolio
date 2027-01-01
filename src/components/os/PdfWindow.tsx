@@ -14,7 +14,7 @@ export function PdfWindow({
   isOpen,
   onClose,
   pdfUrl,
-  title = "Srinivasan-Resume-2026.pdf",
+  title = "Joshua-Resume.pdf",
 }: PdfWindowProps) {
   const [isMaximized, setIsMaximized] = useState(false);
   const [exitAction, setExitAction] = useState<"close" | "minimize">("close");
@@ -178,7 +178,7 @@ export function PdfWindow({
               <div className="flex items-center">
                 <a
                   href={pdfUrl}
-                  download="Srinivasan-Resume-2026.pdf"
+                  download={title}
                   className="flex items-center gap-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/5 px-3 py-1.5 text-xs font-medium text-white/90 transition-all shadow-sm hover:text-white"
                   onClick={(e) => e.stopPropagation()}
                 >
