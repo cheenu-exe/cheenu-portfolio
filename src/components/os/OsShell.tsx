@@ -153,7 +153,7 @@ export function OsShell() {
       </div>
       <MobileTabBar active={view} onChange={setView} />
       <CheenuAiWidget onNavigate={setView} onOpenPdf={() => setPdfOpen(true)} />
-      <PdfWindow isOpen={pdfOpen} onClose={() => setPdfOpen(false)} pdfUrl="/Srinivasan-Resume-2026.pdf" />
+      <PdfWindow isOpen={pdfOpen} onClose={() => setPdfOpen(false)} pdfUrl="/Joshua-Resume.pdf" />
       <Toaster theme="dark" />
     </div>
   );
