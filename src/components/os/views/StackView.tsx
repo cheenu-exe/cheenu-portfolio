@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Brain, Database, Cloud, Code, TerminalSquare, Layout, Cpu, Activity } from "lucide-react";
+import { Brain, Database, Cloud, Code, TerminalSquare, Cpu, Activity, Radar, Search, Scan, Globe, Bug, ShieldCheck } from "lucide-react";
 
 const COMMAND = "npm list -g --depth=0";
 
@@ -22,12 +22,12 @@ const stackItems: StackItem[] = [
 
   // Cybersecurity & Networking
   { name: "Linux", url: "https://cdn.simpleicons.org/linux/FCC624" },
-  { name: "Nmap", Icon: TerminalSquare, color: "#22c55e" },
-  { name: "Gobuster", Icon: TerminalSquare, color: "#14b8a6" },
-  { name: "FFUF", Icon: TerminalSquare, color: "#06b6d4" },
-  { name: "WhatWeb", Icon: TerminalSquare, color: "#8b5cf6" },
-  { name: "Burp Suite", Icon: TerminalSquare, color: "#f97316" },
-  { name: "Caido", Icon: TerminalSquare, color: "#a78bfa" },
+  { name: "Nmap", Icon: Radar, color: "#22c55e" },
+  { name: "Gobuster", Icon: Search, color: "#14b8a6" },
+  { name: "FFUF", Icon: Scan, color: "#06b6d4" },
+  { name: "WhatWeb", Icon: Globe, color: "#8b5cf6" },
+  { name: "Burp Suite", Icon: Bug, color: "#f97316" },
+  { name: "Caido", Icon: ShieldCheck, color: "#a78bfa" },
   { name: "Computer Networks", Icon: Activity, color: "#06b6d4" },
   { name: "Cryptography", Icon: Brain, color: "#a78bfa" },
 
