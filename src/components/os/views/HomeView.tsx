@@ -127,7 +127,7 @@ export function HomeView({ onNavigate }: { onNavigate: (v: View) => void }) {
       <PdfWindow
         isOpen={isPdfOpen}
         onClose={() => setIsPdfOpen(false)}
-        pdfUrl="/Joshua-Resume.pdf"
+        pdfUrl="/Srinivasan%20G.pdf"
       />
     </div>
   );

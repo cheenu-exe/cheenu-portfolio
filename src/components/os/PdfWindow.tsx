@@ -14,7 +14,7 @@ export function PdfWindow({
   isOpen,
   onClose,
   pdfUrl,
-  title = "Srinivasan G Resume.pdf",
+  title = "Srinivasan G.pdf",
 }: PdfWindowProps) {
   const [isMaximized, setIsMaximized] = useState(false);
   const [exitAction, setExitAction] = useState<"close" | "minimize">("close");
