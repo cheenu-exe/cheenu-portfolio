@@ -26,6 +26,8 @@ const stackItems: StackItem[] = [
   { name: "Gobuster", Icon: TerminalSquare, color: "#14b8a6" },
   { name: "FFUF", Icon: TerminalSquare, color: "#06b6d4" },
   { name: "WhatWeb", Icon: TerminalSquare, color: "#8b5cf6" },
+  { name: "Burp Suite", Icon: TerminalSquare, color: "#f97316" },
+  { name: "Caido", Icon: TerminalSquare, color: "#a78bfa" },
   { name: "Computer Networks", Icon: Activity, color: "#06b6d4" },
   { name: "Cryptography", Icon: Brain, color: "#a78bfa" },
 
