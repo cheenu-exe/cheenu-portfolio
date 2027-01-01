@@ -49,8 +49,8 @@ export function ProfileAvatar({ className }: ProfileAvatarProps) {
         >
           <div className="relative h-full w-full animate-morph overflow-hidden border-2 border-primary/40 bg-panel-2 shadow-[0_0_40px_rgba(124,111,205,0.4)] backdrop-blur-xl">
             <img
-              src="/images/avatar.png"
-              alt="Animated avatar of Srinivasan G waving"
+              src="/images/avatar.jpg"
+              alt="Illustrated avatar of Srinivasan G"
               className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
           </div>
