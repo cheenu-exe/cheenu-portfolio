@@ -235,7 +235,7 @@ export const stackGroups: { label: string; items: string[] }[] = [
   },
   {
     label: "Cybersecurity & Networking",
-    items: ["Linux", "Nmap", "Gobuster", "FFUF", "WhatWeb", "Computer Networks", "Cryptography"],
+    items: ["Linux", "Nmap", "Gobuster", "FFUF", "WhatWeb", "Burp Suite", "Caido", "Computer Networks", "Cryptography"],
   },
   {
     label: "Infrastructure & Tools",
