@@ -31,7 +31,7 @@ export function ProfileAvatar({ className }: ProfileAvatarProps) {
         >
           <div className="relative h-full w-full animate-morph overflow-hidden border-2 border-white/15 bg-white/5 shadow-[0_0_40px_rgba(0,0,0,0.6)] backdrop-blur-xl">
             <img
-              src="/images/srinivasan.jpg"
+              src="/images/me.jpg"
               alt="Photo of Srinivasan G"
               className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
